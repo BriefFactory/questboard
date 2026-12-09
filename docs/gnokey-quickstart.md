@@ -32,7 +32,7 @@ Every write is a `maketx call`. Gas is priced at about 1 ugnot per 1,000 gas, so
 
 ```bash
 gnokey maketx call \
-  -pkgpath gno.land/r/nym-brieffactory001/pixelcommons -func Paint \
+  -pkgpath gno.land/r/nym-brieffactory001/pixelcommons/v1 -func Paint \
   -args 5 -args 5 -args 8 \
   -gas-fee 100000ugnot -gas-wanted 20000000 -broadcast \
   -chainid onyx-1 -remote https://rpc.onyx.testnets.gno.land:443 mykey
@@ -44,12 +44,12 @@ To send coins with a call (for example to post a bounty), add `-send 1000000ugno
 
 Realms render themselves as Markdown. Open the realm path on the testnet site:
 
-https://onyx.testnets.gno.land/r/nym-brieffactory001/pixelcommons
+https://onyx.testnets.gno.land/r/nym-brieffactory001/pixelcommons/v1
 
 Or read the raw output from the CLI:
 
 ```bash
-gnokey query vm/qrender --data "gno.land/r/nym-brieffactory001/pixelcommons:" \
+gnokey query vm/qrender --data "gno.land/r/nym-brieffactory001/pixelcommons/v1:" \
   -remote https://rpc.onyx.testnets.gno.land:443
 ```
 

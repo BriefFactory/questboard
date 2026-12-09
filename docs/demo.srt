@@ -1,0 +1,43 @@
+1
+00:00:00,100 --> 00:00:07,684
+Questboard is a bounty board where the reward is locked in the realm itself. Post a job, lock the gold, and pay the hunter who delivers.
+
+2
+00:00:08,384 --> 00:00:17,624
+This is the live board on the onyx testnet. The header shows how much G N O T sits in escrow, how many quests are active, and how much has been paid to hunters.
+
+3
+00:00:18,324 --> 00:00:29,556
+Posting a quest is one call with the reward attached. The coins move into the realm. Anyone can boost the reward, hunters submit a link to their work, and the realm refuses a poster entering their own quest.
+
+4
+00:00:30,256 --> 00:00:40,432
+Here is quest two. Three G N O T from the poster plus a two G N O T boost from another wallet. Two hunters have entered, and each entry has an award link for the poster.
+
+5
+00:00:41,132 --> 00:00:52,004
+The poster awards the quest. In the same transaction the realm sends the full five G N O T escrow to the hunter. You can see the bank event and the balance go up by exactly five.
+
+6
+00:00:52,704 --> 00:00:57,336
+The quest page now shows it as paid, with the winner and the block it settled in.
+
+7
+00:00:58,036 --> 00:01:08,692
+Every address gets a public record: wins and earnings as a hunter, and as a poster, payouts and any quests they let expire after hunters did the work. Stiffing people is visible.
+
+8
+00:01:09,392 --> 00:01:14,936
+And every page runs an escrow check, comparing the realm's real bank balance with what it owes open quests.
+
+9
+00:01:15,636 --> 00:01:24,348
+There is no admin key. If nobody is awarded by the end of the review window, anyone can expire the quest and every backer gets back exactly what they put in.
+
+10
+00:01:25,048 --> 00:01:36,760
+The code is short and readable on chain. A quest is marked settled before coins move, payments only come from direct user calls, and the tests check real balances for awards, refunds and cancellations.
+
+11
+00:01:37,460 --> 00:01:43,844
+Two quests are open on testnet right now, including a bounty for finding a bug in our other realm. Come take one.

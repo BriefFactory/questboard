@@ -1,3 +1,5 @@
+![banner](docs/img/banner.png)
+
 # 🗺️ Questboard
 
 **An escrowed, crowd-fundable bounty board on the gno.land testnet.** Post a job and lock the GNOT reward inside the realm. Anyone can boost the reward. Hunters submit links to their work. The poster awards the whole escrow to one hunter in a single transaction, and if nobody is paid in time, every backer is refunded exactly what they put in.
@@ -8,7 +10,7 @@
 | **Realm path** | `gno.land/r/nym-brieffactory001/questboard` |
 | **Chain** | onyx (`onyx-1`), RPC `https://rpc.onyx.testnets.gno.land:443` |
 | **On-chain source** | https://onyx.testnets.gno.land/r/nym-brieffactory001/questboard$source |
-| **Demo video** | see the DoraHacks BUIDL page |
+| **Demo video** | [docs/demo.mp4](docs/demo.mp4) (under 2 minutes, captioned) |
 
 ## Why
 
@@ -19,6 +21,20 @@ Bounties fail in two ways: the poster never pays ("great work, budget got cut"),
 - **Guaranteed refunds.** If the poster doesn't award anyone by the end of the review window, *anyone* can call `Expire` and every backer gets their exact share back.
 - **Public reputation.** Each address has a record page: wins, GNOT earned, GNOT paid out, and how many quests it let expire after hunters had submitted work.
 - **No admin key.** There is no owner and no function that can move escrowed coins except `Award`, `Cancel` and `Expire` under the rules below.
+
+## Screenshots
+
+| The live board: escrow total, active quests by reward |
+|---|
+| ![The live board: escrow total, active quests by reward](docs/img/board.png) |
+
+| A quest after Award: winner, payout and block on-chain |
+|---|
+| ![A quest after Award: winner, payout and block on-chain](docs/img/quest-paid.png) |
+
+| Public hunter/poster record |
+|---|
+| ![Public hunter/poster record](docs/img/record.png) |
 
 ## Try it on testnet
 
