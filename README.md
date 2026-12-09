@@ -10,7 +10,7 @@
 | **Realm path** | `gno.land/r/nym-brieffactory001/questboard` |
 | **Chain** | onyx (`onyx-1`), RPC `https://rpc.onyx.testnets.gno.land:443` |
 | **On-chain source** | https://onyx.testnets.gno.land/r/nym-brieffactory001/questboard$source |
-| **Demo video** | [docs/demo.mp4](docs/demo.mp4) (under 2 minutes, captioned) |
+| **Demo video** | [docs/demo.mp4](docs/demo.mp4) (about 2 minutes, captioned) |
 
 ## Why
 
