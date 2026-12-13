@@ -1,6 +1,6 @@
 ![banner](docs/img/banner.png)
 
-# 🗺️ Questboard
+# Questboard
 
 **An escrowed, crowd-fundable bounty board on the gno.land testnet.** Post a job and lock the GNOT reward inside the realm. Anyone can boost the reward. Hunters submit links to their work. The poster awards the whole escrow to one hunter in a single transaction, and if nobody is paid in time, every backer is refunded exactly what they put in.
 
@@ -62,11 +62,11 @@ Submitting and awarding also work from the gnoweb page with the Adena wallet (fo
 stateDiagram-v2
     [*] --> Open: Post (+ reward escrowed)
     Open --> Open: Boost / Submit
-    Open --> Cancelled: Cancel (poster, no entries) → refund all backers
-    Open --> Awarded: Award (poster) → full escrow to hunter
+    Open --> Cancelled: Cancel (poster, no entries), refund all backers
+    Open --> Awarded: Award (poster), full escrow to hunter
     Open --> Review: deadline passes
     Review --> Awarded: Award (poster, within ReviewBlocks)
-    Review --> Expired: Expire (anyone, after review) → refund all backers
+    Review --> Expired: Expire (anyone, after review), refund all backers
 ```
 
 ### Rules
